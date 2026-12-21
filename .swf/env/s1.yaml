@@ -1,0 +1,4 @@
+# S1 preview recipe for the blank starter: no app yet, so the preview serves the README and docs as they are.
+# The first plan that picks a stack replaces this file.
+build: mkdir -p dist && cp -r README.md docs dist/
+out: dist/

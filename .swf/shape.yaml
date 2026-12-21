@@ -1,0 +1,4 @@
+# swf platform metadata (factory-hosted, Mode B). Runs do not edit .swf/.
+starter: blank
+shape: S1
+recipe: .swf/env/s1.yaml

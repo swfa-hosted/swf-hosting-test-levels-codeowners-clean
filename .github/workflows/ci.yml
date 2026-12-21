@@ -1,0 +1,22 @@
+name: starter
+on:
+  push:
+    branches: [main]
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  ci:
+    # The job name is the required check `starter / CI` the swf ruleset lists (config/github/starters.json ciCheck).
+    # Blank has no code yet: the job checks the swf metadata and the docs are there. The first plan with a stack replaces it.
+    name: starter / CI
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: swf metadata and docs
+        run: |
+          test -f .swf/shape.yaml
+          test -f "$(sed -n 's/^recipe: //p' .swf/shape.yaml)"
+          test -d docs
+          test -f LICENSE
