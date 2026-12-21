@@ -1,0 +1,22 @@
+# swf:secure-approvers:begin (written by swf; edit project.secureApprovers instead)
+/.github/workflows/** @swfa-hosted/swf-check-approvers
+/.github/actions/** @swfa-hosted/swf-check-approvers
+/.circleci/** @swfa-hosted/swf-check-approvers
+/.gitlab-ci.yml @swfa-hosted/swf-check-approvers
+/.claude/** @swfa-hosted/swf-check-approvers
+/.cursor/rules/** @swfa-hosted/swf-check-approvers
+/.mcp.json @swfa-hosted/swf-check-approvers
+/.husky/** @swfa-hosted/swf-check-approvers
+/.swf/verify.json @swfa-hosted/swf-check-approvers
+/.gitleaks.toml @swfa-hosted/swf-check-approvers
+/.gitleaksignore @swfa-hosted/swf-check-approvers
+/.semgrep/** @swfa-hosted/swf-check-approvers
+/.semgrep.yml @swfa-hosted/swf-check-approvers
+/.semgrep.yaml @swfa-hosted/swf-check-approvers
+/.semgrepignore @swfa-hosted/swf-check-approvers
+/.github/workflows @swfa-hosted/swf-check-approvers
+/secrets @swfa-hosted/swf-check-approvers
+/infra @swfa-hosted/swf-check-approvers
+/deploy/swf-check/** @swfa-hosted/swf-check-approvers
+/.github/CODEOWNERS @swfa-hosted/swf-check-approvers
+# swf:secure-approvers:end
